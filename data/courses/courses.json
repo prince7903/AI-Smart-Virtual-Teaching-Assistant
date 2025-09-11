@@ -1,0 +1,158 @@
+[
+  {
+    "course_id": "DS101",
+    "course_name": "Data Science Fundamentals",
+    "instructor": "Sugandh Kumar Prince",
+    "description": "Introduction to data science concepts, tools, and techniques",
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Introduction to Data Science",
+        "topics": [
+          "What is Data Science",
+          "Data Science Process",
+          "Tools and Technologies"
+        ],
+        "materials": [
+          "lecture_slides.pdf",
+          "reading_list.pdf",
+          "lab_exercises.ipynb"
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Data Collection and Preprocessing",
+        "topics": [
+          "Data Sources",
+          "Data Cleaning",
+          "Feature Engineering"
+        ],
+        "materials": [
+          "preprocessing_guide.pdf",
+          "data_cleaning_lab.ipynb",
+          "case_studies.pdf"
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Exploratory Data Analysis",
+        "topics": [
+          "Statistical Analysis",
+          "Data Visualization",
+          "Pattern Recognition"
+        ],
+        "materials": [
+          "eda_tutorial.pdf",
+          "visualization_examples.ipynb",
+          "statistics_review.pdf"
+        ]
+      }
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.094469"
+  },
+  {
+    "course_id": "ML201",
+    "course_name": "Machine Learning",
+    "instructor": "Sugandh Kumar Prince",
+    "description": "Comprehensive machine learning algorithms and applications",
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Introduction to Machine Learning",
+        "topics": [
+          "ML Types",
+          "Model Evaluation",
+          "Cross-validation"
+        ],
+        "materials": [
+          "ml_intro.pdf",
+          "evaluation_metrics.pdf",
+          "hands_on_lab.ipynb"
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Supervised Learning",
+        "topics": [
+          "Linear Regression",
+          "Classification",
+          "Decision Trees"
+        ],
+        "materials": [
+          "supervised_learning.pdf",
+          "algorithms_comparison.pdf",
+          "implementation_lab.ipynb"
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Unsupervised Learning",
+        "topics": [
+          "Clustering",
+          "Dimensionality Reduction",
+          "Association Rules"
+        ],
+        "materials": [
+          "unsupervised_methods.pdf",
+          "clustering_lab.ipynb",
+          "pca_tutorial.pdf"
+        ]
+      }
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.094469"
+  },
+  {
+    "course_id": "NLP301",
+    "course_name": "Natural Language Processing",
+    "instructor": "Sugandh Kumar Prince",
+    "description": "Text processing and language understanding techniques",
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Text Preprocessing",
+        "topics": [
+          "Tokenization",
+          "Stemming",
+          "Lemmatization"
+        ],
+        "materials": [
+          "text_preprocessing.pdf",
+          "nltk_tutorial.ipynb",
+          "regex_guide.pdf"
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Language Models",
+        "topics": [
+          "N-grams",
+          "Word Embeddings",
+          "Transformers"
+        ],
+        "materials": [
+          "language_models.pdf",
+          "word2vec_lab.ipynb",
+          "transformer_architecture.pdf"
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "NLP Applications",
+        "topics": [
+          "Sentiment Analysis",
+          "Named Entity Recognition",
+          "Question Answering"
+        ],
+        "materials": [
+          "nlp_applications.pdf",
+          "sentiment_analysis_lab.ipynb",
+          "ner_tutorial.pdf"
+        ]
+      }
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.094469"
+  }
+]

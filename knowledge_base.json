@@ -1,0 +1,95 @@
+{
+  "knowledge_base": [
+    {
+      "id": 1,
+      "topic": "Operating Systems - Process Management",
+      "content": "Process management is a core function of operating systems. A process is a program in execution, consisting of program code, data, and system resources. The OS manages processes through scheduling algorithms like Round Robin, First Come First Serve (FCFS), and Shortest Job First (SJF). Process states include New, Ready, Running, Waiting, and Terminated.",
+      "keywords": ["process", "scheduling", "round robin", "fcfs", "sjf", "process states", "operating system"],
+      "difficulty": "intermediate"
+    },
+    {
+      "id": 2,
+      "topic": "Database Normalization",
+      "content": "Database normalization is the process of organizing data to reduce redundancy and improve data integrity. The normal forms are: 1NF (atomic values), 2NF (no partial dependencies), 3NF (no transitive dependencies), and BCNF (Boyce-Codd Normal Form). Normalization helps eliminate data anomalies and ensures efficient storage.",
+      "keywords": ["normalization", "1nf", "2nf", "3nf", "bcnf", "database", "redundancy", "data integrity"],
+      "difficulty": "advanced"
+    },
+    {
+      "id": 3,
+      "topic": "Machine Learning - Supervised Learning",
+      "content": "Supervised learning uses labeled training data to learn a mapping from inputs to outputs. Common algorithms include Linear Regression (for continuous outputs), Logistic Regression (for binary classification), Decision Trees, Random Forest, and Support Vector Machines (SVM). The goal is to make accurate predictions on new, unseen data.",
+      "keywords": ["supervised learning", "linear regression", "logistic regression", "decision trees", "random forest", "svm", "classification"],
+      "difficulty": "intermediate"
+    },
+    {
+      "id": 4,
+      "topic": "Data Structures - Binary Trees",
+      "content": "A binary tree is a hierarchical data structure where each node has at most two children: left and right. Binary Search Trees (BST) maintain the property that left child < parent < right child. Tree traversals include In-order (left, root, right), Pre-order (root, left, right), and Post-order (left, right, root). Time complexity for search, insert, and delete is O(log n) for balanced trees.",
+      "keywords": ["binary tree", "bst", "binary search tree", "traversal", "inorder", "preorder", "postorder", "tree"],
+      "difficulty": "intermediate"
+    },
+    {
+      "id": 5,
+      "topic": "Computer Networks - TCP/IP Model",
+      "content": "The TCP/IP model has four layers: Application (HTTP, FTP, SMTP), Transport (TCP, UDP), Internet (IP), and Network Access (Ethernet, WiFi). TCP provides reliable, connection-oriented communication with error checking and flow control. UDP is connectionless and faster but less reliable. IP handles routing and addressing using IPv4 or IPv6.",
+      "keywords": ["tcp", "ip", "udp", "http", "networking", "layers", "protocol", "ipv4", "ipv6"],
+      "difficulty": "intermediate"
+    },
+    {
+      "id": 6,
+      "topic": "Algorithms - Sorting",
+      "content": "Sorting algorithms arrange elements in a specific order. Bubble Sort (O(n²)) repeatedly swaps adjacent elements. Merge Sort (O(n log n)) uses divide-and-conquer approach. Quick Sort (O(n log n) average) selects a pivot and partitions the array. Heap Sort (O(n log n)) uses a binary heap structure. Selection Sort (O(n²)) finds the minimum element in each iteration.",
+      "keywords": ["sorting", "bubble sort", "merge sort", "quick sort", "heap sort", "selection sort", "algorithm", "complexity"],
+      "difficulty": "intermediate"
+    },
+    {
+      "id": 7,
+      "topic": "Web Development - REST APIs",
+      "content": "REST (Representational State Transfer) is an architectural style for web services. RESTful APIs use HTTP methods: GET (retrieve data), POST (create new resource), PUT (update existing resource), DELETE (remove resource). APIs should be stateless, cacheable, and use standard HTTP status codes (200 OK, 404 Not Found, 500 Internal Server Error).",
+      "keywords": ["rest", "api", "http", "get", "post", "put", "delete", "web development", "status codes"],
+      "difficulty": "beginner"
+    },
+    {
+      "id": 8,
+      "topic": "Software Engineering - Agile Methodology",
+      "content": "Agile is an iterative software development methodology emphasizing collaboration, flexibility, and customer feedback. Scrum is a popular Agile framework with roles (Product Owner, Scrum Master, Development Team), events (Sprint, Daily Standup, Sprint Review, Retrospective), and artifacts (Product Backlog, Sprint Backlog, Increment).",
+      "keywords": ["agile", "scrum", "sprint", "product owner", "scrum master", "standup", "retrospective", "software engineering"],
+      "difficulty": "beginner"
+    },
+    {
+      "id": 9,
+      "topic": "Machine Learning - Neural Networks",
+      "content": "Neural networks are inspired by biological neurons and consist of interconnected nodes (neurons) organized in layers: input layer, hidden layers, and output layer. Each connection has a weight, and neurons apply activation functions (ReLU, Sigmoid, Tanh). Training uses backpropagation to adjust weights and minimize loss functions.",
+      "keywords": ["neural networks", "neurons", "layers", "weights", "activation function", "relu", "sigmoid", "backpropagation"],
+      "difficulty": "advanced"
+    },
+    {
+      "id": 10,
+      "topic": "Database - SQL Joins",
+      "content": "SQL joins combine data from multiple tables. INNER JOIN returns matching records from both tables. LEFT JOIN returns all records from the left table and matching records from the right. RIGHT JOIN returns all records from the right table and matching records from the left. FULL OUTER JOIN returns all records when there's a match in either table.",
+      "keywords": ["sql", "joins", "inner join", "left join", "right join", "outer join", "database", "tables"],
+      "difficulty": "intermediate"
+    },
+    {
+      "id": 11,
+      "topic": "Operating Systems - Memory Management",
+      "content": "Memory management handles allocation and deallocation of memory space. Virtual memory allows programs to use more memory than physically available through paging and segmentation. Page replacement algorithms include FIFO (First In First Out), LRU (Least Recently Used), and Optimal. Memory allocation strategies include First Fit, Best Fit, and Worst Fit.",
+      "keywords": ["memory management", "virtual memory", "paging", "segmentation", "fifo", "lru", "page replacement"],
+      "difficulty": "advanced"
+    },
+    {
+      "id": 12,
+      "topic": "Data Structures - Hash Tables",
+      "content": "Hash tables use hash functions to map keys to array indices for fast data retrieval. Collision resolution methods include Chaining (using linked lists) and Open Addressing (Linear Probing, Quadratic Probing, Double Hashing). Average time complexity for search, insert, and delete operations is O(1), but worst case can be O(n).",
+      "keywords": ["hash table", "hash function", "collision", "chaining", "linear probing", "quadratic probing", "hashing"],
+      "difficulty": "intermediate"
+    }
+  ],
+  "metadata": {
+    "total_entries": 12,
+    "subjects": ["Operating Systems", "Database Management", "Machine Learning", "Data Structures", "Computer Networks", "Algorithms", "Web Development", "Software Engineering"],
+    "difficulty_levels": ["beginner", "intermediate", "advanced"],
+    "created_by": "Sugandh Kumar Prince",
+    "last_updated": "2024-01-01"
+  }
+}

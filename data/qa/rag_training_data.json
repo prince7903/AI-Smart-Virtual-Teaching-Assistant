@@ -1,0 +1,163 @@
+[
+  {
+    "id": 1,
+    "query": "What is machine learning?",
+    "context": "Machine learning is a subset of artificial intelligence that enables computers to learn and make decisions from data without being explicitly programmed for every task.",
+    "response": "Machine learning is a subset of artificial intelligence that enables computers to learn and make decisions from data without being explicitly programmed for every task.",
+    "metadata": {
+      "category": "Machine Learning",
+      "difficulty": "beginner",
+      "tags": [
+        "ML",
+        "AI",
+        "basics"
+      ],
+      "author": "Sugandh Kumar Prince"
+    }
+  },
+  {
+    "id": 2,
+    "query": "Explain the difference between supervised and unsupervised learning.",
+    "context": "Supervised learning uses labeled data to train models, while unsupervised learning finds patterns in unlabeled data. Supervised learning includes classification and regression, while unsupervised includes clustering and dimensionality reduction.",
+    "response": "Supervised learning uses labeled data to train models, while unsupervised learning finds patterns in unlabeled data. Supervised learning includes classification and regression, while unsupervised includes clustering and dimensionality reduction.",
+    "metadata": {
+      "category": "Machine Learning",
+      "difficulty": "intermediate",
+      "tags": [
+        "supervised",
+        "unsupervised",
+        "learning types"
+      ],
+      "author": "Sugandh Kumar Prince"
+    }
+  },
+  {
+    "id": 3,
+    "query": "What is a neural network?",
+    "context": "A neural network is a computing system inspired by biological neural networks. It consists of interconnected nodes (neurons) organized in layers that process information and learn patterns from data.",
+    "response": "A neural network is a computing system inspired by biological neural networks. It consists of interconnected nodes (neurons) organized in layers that process information and learn patterns from data.",
+    "metadata": {
+      "category": "Deep Learning",
+      "difficulty": "intermediate",
+      "tags": [
+        "neural networks",
+        "deep learning",
+        "AI"
+      ],
+      "author": "Sugandh Kumar Prince"
+    }
+  },
+  {
+    "id": 4,
+    "query": "How does natural language processing work?",
+    "context": "Natural Language Processing (NLP) combines computational linguistics with machine learning to help computers understand, interpret, and generate human language. It involves tokenization, parsing, semantic analysis, and various ML techniques.",
+    "response": "Natural Language Processing (NLP) combines computational linguistics with machine learning to help computers understand, interpret, and generate human language. It involves tokenization, parsing, semantic analysis, and various ML techniques.",
+    "metadata": {
+      "category": "Natural Language Processing",
+      "difficulty": "intermediate",
+      "tags": [
+        "NLP",
+        "text processing",
+        "linguistics"
+      ],
+      "author": "Sugandh Kumar Prince"
+    }
+  },
+  {
+    "id": 5,
+    "query": "What is the purpose of data preprocessing?",
+    "context": "Data preprocessing prepares raw data for analysis by cleaning, transforming, and organizing it. This includes handling missing values, removing outliers, normalizing data, and feature engineering to improve model performance.",
+    "response": "Data preprocessing prepares raw data for analysis by cleaning, transforming, and organizing it. This includes handling missing values, removing outliers, normalizing data, and feature engineering to improve model performance.",
+    "metadata": {
+      "category": "Data Science",
+      "difficulty": "beginner",
+      "tags": [
+        "data preprocessing",
+        "data cleaning",
+        "feature engineering"
+      ],
+      "author": "Sugandh Kumar Prince"
+    }
+  },
+  {
+    "id": 6,
+    "query": "Explain cross-validation in machine learning.",
+    "context": "Cross-validation is a technique to assess model performance by dividing data into multiple folds, training on some folds and testing on others. K-fold cross-validation helps ensure the model generalizes well to unseen data.",
+    "response": "Cross-validation is a technique to assess model performance by dividing data into multiple folds, training on some folds and testing on others. K-fold cross-validation helps ensure the model generalizes well to unseen data.",
+    "metadata": {
+      "category": "Machine Learning",
+      "difficulty": "intermediate",
+      "tags": [
+        "cross-validation",
+        "model evaluation",
+        "k-fold"
+      ],
+      "author": "Sugandh Kumar Prince"
+    }
+  },
+  {
+    "id": 7,
+    "query": "What is overfitting and how to prevent it?",
+    "context": "Overfitting occurs when a model learns training data too well, including noise, leading to poor generalization. Prevention methods include regularization, cross-validation, early stopping, and using more training data.",
+    "response": "Overfitting occurs when a model learns training data too well, including noise, leading to poor generalization. Prevention methods include regularization, cross-validation, early stopping, and using more training data.",
+    "metadata": {
+      "category": "Machine Learning",
+      "difficulty": "intermediate",
+      "tags": [
+        "overfitting",
+        "regularization",
+        "generalization"
+      ],
+      "author": "Sugandh Kumar Prince"
+    }
+  },
+  {
+    "id": 8,
+    "query": "What are the main types of machine learning algorithms?",
+    "context": "Main types include: 1) Supervised Learning (classification, regression), 2) Unsupervised Learning (clustering, dimensionality reduction), 3) Reinforcement Learning (reward-based learning), and 4) Semi-supervised Learning (combination of labeled and unlabeled data).",
+    "response": "Main types include: 1) Supervised Learning (classification, regression), 2) Unsupervised Learning (clustering, dimensionality reduction), 3) Reinforcement Learning (reward-based learning), and 4) Semi-supervised Learning (combination of labeled and unlabeled data).",
+    "metadata": {
+      "category": "Machine Learning",
+      "difficulty": "beginner",
+      "tags": [
+        "algorithm types",
+        "classification",
+        "clustering"
+      ],
+      "author": "Sugandh Kumar Prince"
+    }
+  },
+  {
+    "id": 9,
+    "query": "How does a decision tree work?",
+    "context": "A decision tree makes predictions by splitting data based on feature values, creating a tree-like structure. Each internal node represents a feature test, branches represent outcomes, and leaves represent predictions. It's interpretable and handles both numerical and categorical data.",
+    "response": "A decision tree makes predictions by splitting data based on feature values, creating a tree-like structure. Each internal node represents a feature test, branches represent outcomes, and leaves represent predictions. It's interpretable and handles both numerical and categorical data.",
+    "metadata": {
+      "category": "Machine Learning",
+      "difficulty": "intermediate",
+      "tags": [
+        "decision tree",
+        "classification",
+        "interpretability"
+      ],
+      "author": "Sugandh Kumar Prince"
+    }
+  },
+  {
+    "id": 10,
+    "query": "What is the difference between AI, ML, and Deep Learning?",
+    "context": "AI is the broadest concept of machines performing tasks intelligently. ML is a subset of AI that learns from data. Deep Learning is a subset of ML using neural networks with multiple layers to model complex patterns.",
+    "response": "AI is the broadest concept of machines performing tasks intelligently. ML is a subset of AI that learns from data. Deep Learning is a subset of ML using neural networks with multiple layers to model complex patterns.",
+    "metadata": {
+      "category": "Artificial Intelligence",
+      "difficulty": "beginner",
+      "tags": [
+        "AI",
+        "ML",
+        "deep learning",
+        "hierarchy"
+      ],
+      "author": "Sugandh Kumar Prince"
+    }
+  }
+]

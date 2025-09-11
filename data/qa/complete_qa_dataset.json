@@ -1,0 +1,773 @@
+[
+  {
+    "id": 1,
+    "question": "What is machine learning?",
+    "answer": "Machine learning is a subset of artificial intelligence that enables computers to learn and make decisions from data without being explicitly programmed for every task.",
+    "category": "Machine Learning",
+    "difficulty": "beginner",
+    "tags": [
+      "ML",
+      "AI",
+      "basics"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.084475"
+  },
+  {
+    "id": 2,
+    "question": "Explain the difference between supervised and unsupervised learning.",
+    "answer": "Supervised learning uses labeled data to train models, while unsupervised learning finds patterns in unlabeled data. Supervised learning includes classification and regression, while unsupervised includes clustering and dimensionality reduction.",
+    "category": "Machine Learning",
+    "difficulty": "intermediate",
+    "tags": [
+      "supervised",
+      "unsupervised",
+      "learning types"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.084475"
+  },
+  {
+    "id": 3,
+    "question": "What is a neural network?",
+    "answer": "A neural network is a computing system inspired by biological neural networks. It consists of interconnected nodes (neurons) organized in layers that process information and learn patterns from data.",
+    "category": "Deep Learning",
+    "difficulty": "intermediate",
+    "tags": [
+      "neural networks",
+      "deep learning",
+      "AI"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.084475"
+  },
+  {
+    "id": 4,
+    "question": "How does natural language processing work?",
+    "answer": "Natural Language Processing (NLP) combines computational linguistics with machine learning to help computers understand, interpret, and generate human language. It involves tokenization, parsing, semantic analysis, and various ML techniques.",
+    "category": "Natural Language Processing",
+    "difficulty": "intermediate",
+    "tags": [
+      "NLP",
+      "text processing",
+      "linguistics"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.084475"
+  },
+  {
+    "id": 5,
+    "question": "What is the purpose of data preprocessing?",
+    "answer": "Data preprocessing prepares raw data for analysis by cleaning, transforming, and organizing it. This includes handling missing values, removing outliers, normalizing data, and feature engineering to improve model performance.",
+    "category": "Data Science",
+    "difficulty": "beginner",
+    "tags": [
+      "data preprocessing",
+      "data cleaning",
+      "feature engineering"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.084475"
+  },
+  {
+    "id": 6,
+    "question": "Explain cross-validation in machine learning.",
+    "answer": "Cross-validation is a technique to assess model performance by dividing data into multiple folds, training on some folds and testing on others. K-fold cross-validation helps ensure the model generalizes well to unseen data.",
+    "category": "Machine Learning",
+    "difficulty": "intermediate",
+    "tags": [
+      "cross-validation",
+      "model evaluation",
+      "k-fold"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.084475"
+  },
+  {
+    "id": 7,
+    "question": "What is overfitting and how to prevent it?",
+    "answer": "Overfitting occurs when a model learns training data too well, including noise, leading to poor generalization. Prevention methods include regularization, cross-validation, early stopping, and using more training data.",
+    "category": "Machine Learning",
+    "difficulty": "intermediate",
+    "tags": [
+      "overfitting",
+      "regularization",
+      "generalization"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.084475"
+  },
+  {
+    "id": 8,
+    "question": "What are the main types of machine learning algorithms?",
+    "answer": "Main types include: 1) Supervised Learning (classification, regression), 2) Unsupervised Learning (clustering, dimensionality reduction), 3) Reinforcement Learning (reward-based learning), and 4) Semi-supervised Learning (combination of labeled and unlabeled data).",
+    "category": "Machine Learning",
+    "difficulty": "beginner",
+    "tags": [
+      "algorithm types",
+      "classification",
+      "clustering"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.084475"
+  },
+  {
+    "id": 9,
+    "question": "How does a decision tree work?",
+    "answer": "A decision tree makes predictions by splitting data based on feature values, creating a tree-like structure. Each internal node represents a feature test, branches represent outcomes, and leaves represent predictions. It's interpretable and handles both numerical and categorical data.",
+    "category": "Machine Learning",
+    "difficulty": "intermediate",
+    "tags": [
+      "decision tree",
+      "classification",
+      "interpretability"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.084475"
+  },
+  {
+    "id": 10,
+    "question": "What is the difference between AI, ML, and Deep Learning?",
+    "answer": "AI is the broadest concept of machines performing tasks intelligently. ML is a subset of AI that learns from data. Deep Learning is a subset of ML using neural networks with multiple layers to model complex patterns.",
+    "category": "Artificial Intelligence",
+    "difficulty": "beginner",
+    "tags": [
+      "AI",
+      "ML",
+      "deep learning",
+      "hierarchy"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.084475"
+  },
+  {
+    "id": 1000,
+    "question": "What is deep learning?",
+    "answer": "This is a generated answer about deep learning. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "deep_learning",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1001,
+    "question": "How does deep learning work?",
+    "answer": "This is a generated answer about deep learning. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "deep_learning",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1002,
+    "question": "Explain the concept of deep learning.",
+    "answer": "This is a generated answer about deep learning. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "deep_learning",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1003,
+    "question": "What are the applications of deep learning?",
+    "answer": "This is a generated answer about deep learning. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "deep_learning",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1004,
+    "question": "What are the advantages and disadvantages of deep learning?",
+    "answer": "This is a generated answer about deep learning. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "deep_learning",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1005,
+    "question": "What is computer vision?",
+    "answer": "This is a generated answer about computer vision. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "computer_vision",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1006,
+    "question": "How does computer vision work?",
+    "answer": "This is a generated answer about computer vision. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "computer_vision",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1007,
+    "question": "Explain the concept of computer vision.",
+    "answer": "This is a generated answer about computer vision. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "computer_vision",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1008,
+    "question": "What are the applications of computer vision?",
+    "answer": "This is a generated answer about computer vision. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "computer_vision",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1009,
+    "question": "What are the advantages and disadvantages of computer vision?",
+    "answer": "This is a generated answer about computer vision. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "computer_vision",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1010,
+    "question": "What is reinforcement learning?",
+    "answer": "This is a generated answer about reinforcement learning. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "reinforcement_learning",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1011,
+    "question": "How does reinforcement learning work?",
+    "answer": "This is a generated answer about reinforcement learning. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "reinforcement_learning",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1012,
+    "question": "Explain the concept of reinforcement learning.",
+    "answer": "This is a generated answer about reinforcement learning. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "reinforcement_learning",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1013,
+    "question": "What are the applications of reinforcement learning?",
+    "answer": "This is a generated answer about reinforcement learning. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "reinforcement_learning",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1014,
+    "question": "What are the advantages and disadvantages of reinforcement learning?",
+    "answer": "This is a generated answer about reinforcement learning. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "reinforcement_learning",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1015,
+    "question": "What is data visualization?",
+    "answer": "This is a generated answer about data visualization. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "data_visualization",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1016,
+    "question": "How does data visualization work?",
+    "answer": "This is a generated answer about data visualization. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "data_visualization",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1017,
+    "question": "Explain the concept of data visualization.",
+    "answer": "This is a generated answer about data visualization. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "data_visualization",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1018,
+    "question": "What are the applications of data visualization?",
+    "answer": "This is a generated answer about data visualization. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "data_visualization",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1019,
+    "question": "What are the advantages and disadvantages of data visualization?",
+    "answer": "This is a generated answer about data visualization. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "data_visualization",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1020,
+    "question": "What is statistical analysis?",
+    "answer": "This is a generated answer about statistical analysis. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "statistical_analysis",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1021,
+    "question": "How does statistical analysis work?",
+    "answer": "This is a generated answer about statistical analysis. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "statistical_analysis",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1022,
+    "question": "Explain the concept of statistical analysis.",
+    "answer": "This is a generated answer about statistical analysis. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "statistical_analysis",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1023,
+    "question": "What are the applications of statistical analysis?",
+    "answer": "This is a generated answer about statistical analysis. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "statistical_analysis",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1024,
+    "question": "What are the advantages and disadvantages of statistical analysis?",
+    "answer": "This is a generated answer about statistical analysis. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "statistical_analysis",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1025,
+    "question": "What is big data?",
+    "answer": "This is a generated answer about big data. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "big_data",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1026,
+    "question": "How does big data work?",
+    "answer": "This is a generated answer about big data. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "big_data",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1027,
+    "question": "Explain the concept of big data.",
+    "answer": "This is a generated answer about big data. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "big_data",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1028,
+    "question": "What are the applications of big data?",
+    "answer": "This is a generated answer about big data. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "big_data",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1029,
+    "question": "What are the advantages and disadvantages of big data?",
+    "answer": "This is a generated answer about big data. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "big_data",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1030,
+    "question": "What is cloud computing?",
+    "answer": "This is a generated answer about cloud computing. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "cloud_computing",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1031,
+    "question": "How does cloud computing work?",
+    "answer": "This is a generated answer about cloud computing. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "cloud_computing",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1032,
+    "question": "Explain the concept of cloud computing.",
+    "answer": "This is a generated answer about cloud computing. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "cloud_computing",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1033,
+    "question": "What are the applications of cloud computing?",
+    "answer": "This is a generated answer about cloud computing. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "cloud_computing",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1034,
+    "question": "What are the advantages and disadvantages of cloud computing?",
+    "answer": "This is a generated answer about cloud computing. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "cloud_computing",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1035,
+    "question": "What is database design?",
+    "answer": "This is a generated answer about database design. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "database_design",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1036,
+    "question": "How does database design work?",
+    "answer": "This is a generated answer about database design. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "database_design",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1037,
+    "question": "Explain the concept of database design.",
+    "answer": "This is a generated answer about database design. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "database_design",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1038,
+    "question": "What are the applications of database design?",
+    "answer": "This is a generated answer about database design. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "database_design",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1039,
+    "question": "What are the advantages and disadvantages of database design?",
+    "answer": "This is a generated answer about database design. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "database_design",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1040,
+    "question": "What is web development?",
+    "answer": "This is a generated answer about web development. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "web_development",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1041,
+    "question": "How does web development work?",
+    "answer": "This is a generated answer about web development. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "web_development",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1042,
+    "question": "Explain the concept of web development.",
+    "answer": "This is a generated answer about web development. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "web_development",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1043,
+    "question": "What are the applications of web development?",
+    "answer": "This is a generated answer about web development. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "web_development",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  },
+  {
+    "id": 1044,
+    "question": "What are the advantages and disadvantages of web development?",
+    "answer": "This is a generated answer about web development. In a real implementation, this would be replaced with actual educational content.",
+    "category": "Generated Content",
+    "difficulty": "intermediate",
+    "tags": [
+      "web_development",
+      "generated"
+    ],
+    "created_by": "Sugandh Kumar Prince",
+    "created_at": "2025-09-06T20:49:41.100476",
+    "is_synthetic": true
+  }
+]
